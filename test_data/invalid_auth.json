@@ -1,0 +1,5 @@
+[
+  {"case": "wrong password", "username": "admin", "password": "wrong"},
+  {"case": "unknown user", "username": "nobody", "password": "password123"},
+  {"case": "empty fields", "username": "", "password": ""}
+]
