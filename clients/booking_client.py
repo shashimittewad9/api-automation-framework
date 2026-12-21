@@ -18,8 +18,8 @@ class BookingClient(BaseClient):
     def create(self, booking: dict):
         return self.post("/booking", json=booking)
 
-    def update(self, booking_id: int, booking: dict):
-        return self.put(f"/booking/{booking_id}", json=booking)
+    def update(self, booking_id: int, booking: dict, **kwargs):
+        return self.put(f"/booking/{booking_id}", json=booking, **kwargs)
 
     def partial_update(self, booking_id: int, fields: dict):
         return self.patch(f"/booking/{booking_id}", json=fields)

@@ -5,8 +5,19 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+    inputs:
+      marker:
+        description: "pytest marker expression (smoke, regression, negative, security, performance); empty runs all"
+        default: ""
   schedule:
     - cron: "30 3 * * 1-5"   # weekdays 9:00 IST
+
+permissions:
+  contents: read
+
+concurrency:
+  group: api-tests-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   test:
@@ -22,12 +33,38 @@ jobs:
       - run: pip install -r requirements.txt
       - run: ruff check .
       - name: Run API tests
-        run: pytest -n 4 --reruns 1 --junitxml=reports/junit.xml
+        env:
+          MARKER: ${{ github.event.inputs.marker }}
+        run: |
+          if [ -n "$MARKER" ]; then
+            pytest -n 4 --reruns 1 --junitxml=reports/junit.xml -m "$MARKER"
+          else
+            pytest -n 4 --reruns 1 --junitxml=reports/junit.xml
+          fi
       - name: Test summary
         if: always()
         uses: test-summary/action@v2
         with:
           paths: reports/junit.xml
+      - name: Keep the trend from the last published report
+        if: always()
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: gh-pages
+          path: last-report
+      - name: Add run details to the report
+        if: always()
+        run: |
+          mkdir -p reports/allure-results
+          if [ -d last-report/history ]; then cp -r last-report/history reports/allure-results/; fi
+          cat > reports/allure-results/executor.json <<EOF
+          {"name": "GitHub Actions", "type": "github", "buildName": "Run ${{ github.run_number }}",
+           "buildUrl": "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}",
+           "reportName": "API automation framework"}
+          EOF
+          printf 'API.URL=https://restful-booker.herokuapp.com\nEnvironment=qa\nTrigger=${{ github.event_name }}\n' \
+            > reports/allure-results/environment.properties
       - uses: actions/setup-java@v4
         if: always()
         with:
@@ -43,3 +80,22 @@ jobs:
         with:
           name: api-test-report
           path: reports/
+
+  publish:
+    needs: test
+    if: always() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: api-test-report
+          path: reports
+      - name: Publish the report to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: reports/allure-report
+          force_orphan: true
+          commit_message: "Publish Allure report for run ${{ github.run_number }}"
