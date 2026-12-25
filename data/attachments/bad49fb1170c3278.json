@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "PUT",
+    "url": "https://restful-booker.herokuapp.com/booking/488",
+    "body": {
+      "firstname": "Ekalinga",
+      "lastname": "Pandit",
+      "totalprice": 8451,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-01-05",
+        "checkout": "2027-01-10"
+      },
+      "additionalneeds": "Breakfast"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"firstname\":\"Ekalinga\",\"lastname\":\"Pandit\",\"totalprice\":8451,\"depositpaid\":false,\"bookingdates\":{\"checkin\":\"2027-01-05\",\"checkout\":\"2027-01-10\"},\"additionalneeds\":\"Breakfast\"}"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "request": {
+    "method": "DELETE",
+    "url": "https://restful-booker.herokuapp.com/booking/488",
+    "body": null
+  },
+  "response": {
+    "status": 201,
+    "body": "Created"
+  }
+}

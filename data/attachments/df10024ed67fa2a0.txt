@@ -1,0 +1,3 @@
+INFO     AuthClient:base_client.py:23 POST /auth -> 200 (125 ms)
+INFO     BookingClient:base_client.py:23 POST /booking -> 200 (142 ms)
+INFO     BookingClient:base_client.py:23 DELETE /booking/467 -> 201 (41 ms)

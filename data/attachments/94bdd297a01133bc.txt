@@ -1,0 +1,1 @@
+INFO     BookingClient:base_client.py:23 GET /booking/999999999 -> 404 (31 ms)

@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "PATCH",
+    "url": "https://restful-booker.herokuapp.com/booking/469",
+    "body": {
+      "totalprice": 7777
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"firstname\":\"Jasmit\",\"lastname\":\"Raju\",\"totalprice\":7777,\"depositpaid\":false,\"bookingdates\":{\"checkin\":\"2027-02-10\",\"checkout\":\"2027-02-11\"},\"additionalneeds\":\"Late checkout\"}"
+  }
+}

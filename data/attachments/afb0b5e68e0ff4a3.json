@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://restful-booker.herokuapp.com/booking",
+    "body": {
+      "lastname": "Sankar",
+      "totalprice": 3219,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-01-10",
+        "checkout": "2027-01-17"
+      },
+      "additionalneeds": "Lunch"
+    }
+  },
+  "response": {
+    "status": 500,
+    "body": "Internal Server Error"
+  }
+}

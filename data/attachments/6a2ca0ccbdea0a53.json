@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "PUT",
+    "url": "https://restful-booker.herokuapp.com/booking/472",
+    "body": {
+      "firstname": "Panini",
+      "lastname": "Sekhon",
+      "totalprice": 7549,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2027-02-07",
+        "checkout": "2027-02-08"
+      },
+      "additionalneeds": "Airport pickup"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"firstname\":\"Panini\",\"lastname\":\"Sekhon\",\"totalprice\":7549,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2027-02-07\",\"checkout\":\"2027-02-08\"},\"additionalneeds\":\"Airport pickup\"}"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "PUT",
+    "url": "https://restful-booker.herokuapp.com/booking/485",
+    "body": {
+      "firstname": "Ati",
+      "lastname": "Balakrishnan",
+      "totalprice": 4559,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-01-14",
+        "checkout": "2027-01-20"
+      },
+      "additionalneeds": "Breakfast"
+    }
+  },
+  "response": {
+    "status": 403,
+    "body": "Forbidden"
+  }
+}

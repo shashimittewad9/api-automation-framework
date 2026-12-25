@@ -1,0 +1,1 @@
+INFO     AuthClient:base_client.py:23 POST /auth -> 200 (27 ms)

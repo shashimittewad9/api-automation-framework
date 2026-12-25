@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://restful-booker.herokuapp.com/booking",
+    "body": {
+      "firstname": "Hemal",
+      "lastname": "Kuruvilla",
+      "totalprice": 5277,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-01-25",
+        "checkout": "2027-01-28"
+      },
+      "additionalneeds": "Breakfast"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"bookingid\":479,\"booking\":{\"firstname\":\"Hemal\",\"lastname\":\"Kuruvilla\",\"totalprice\":5277,\"depositpaid\":false,\"bookingdates\":{\"checkin\":\"2027-01-25\",\"checkout\":\"2027-01-28\"},\"additionalneeds\":\"Breakfast\"}}"
+  }
+}

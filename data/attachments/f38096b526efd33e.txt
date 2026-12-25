@@ -1,0 +1,1 @@
+INFO     BookingClient:base_client.py:23 GET /ping -> 201 (31 ms)

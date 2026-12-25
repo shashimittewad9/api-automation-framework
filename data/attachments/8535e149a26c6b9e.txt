@@ -1,0 +1,3 @@
+INFO     BookingClient:base_client.py:23 POST /booking -> 200 (42 ms)
+INFO     BookingClient:base_client.py:23 DELETE /booking/476 -> 403 (38 ms)
+INFO     BookingClient:base_client.py:23 DELETE /booking/476 -> 201 (41 ms)

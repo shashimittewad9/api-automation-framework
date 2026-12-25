@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://restful-booker.herokuapp.com/booking",
+    "body": {
+      "firstname": "Balvan",
+      "lastname": "Nayak",
+      "totalprice": 3838,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2027-01-21",
+        "checkout": "2027-01-23"
+      },
+      "additionalneeds": "Lunch"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"bookingid\":481,\"booking\":{\"firstname\":\"Balvan\",\"lastname\":\"Nayak\",\"totalprice\":3838,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2027-01-21\",\"checkout\":\"2027-01-23\"},\"additionalneeds\":\"Lunch\"}}"
+  }
+}

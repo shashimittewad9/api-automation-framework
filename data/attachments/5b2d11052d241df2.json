@@ -1,0 +1,11 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://restful-booker.herokuapp.com/booking/477",
+    "body": null
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"firstname\":\"Lipika\",\"lastname\":\"Madan\",\"totalprice\":2776,\"depositpaid\":false,\"bookingdates\":{\"checkin\":\"2027-01-21\",\"checkout\":\"2027-01-22\"},\"additionalneeds\":\"Lunch\"}"
+  }
+}
