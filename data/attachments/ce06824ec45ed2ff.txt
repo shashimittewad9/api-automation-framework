@@ -1,0 +1,8 @@
+INFO     BookingClient:base_client.py:23 POST /booking -> 200 (22 ms)
+INFO     BookingClient:base_client.py:23 GET /ping -> 201 (20 ms)
+INFO     BookingClient:base_client.py:23 GET /ping -> 201 (20 ms)
+INFO     BookingClient:base_client.py:23 GET /ping -> 201 (20 ms)
+INFO     BookingClient:base_client.py:23 GET /ping -> 201 (20 ms)
+INFO     BookingClient:base_client.py:23 GET /ping -> 201 (20 ms)
+INFO     BookingClient:base_client.py:23 GET /ping -> 201 (21 ms)
+INFO     BookingClient:base_client.py:23 DELETE /booking/1746 -> 201 (22 ms)

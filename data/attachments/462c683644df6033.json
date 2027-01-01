@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://restful-booker.herokuapp.com/auth",
+    "body": {
+      "username": "nobody",
+      "password": "password123"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"reason\":\"Bad credentials\"}"
+  }
+}

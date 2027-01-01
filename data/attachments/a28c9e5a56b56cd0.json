@@ -1,0 +1,11 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://restful-booker.herokuapp.com/booking/1751",
+    "body": null
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"firstname\":\"Caleb\",\"lastname\":\"Kuruvilla\",\"totalprice\":8791,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2027-02-25\",\"checkout\":\"2027-02-26\"},\"additionalneeds\":\"Late checkout\"}"
+  }
+}

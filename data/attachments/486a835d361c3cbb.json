@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://restful-booker.herokuapp.com/booking",
+    "body": {
+      "firstname": "Peter",
+      "lastname": "Aggarwal",
+      "totalprice": 6579,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-01-16",
+        "checkout": "2027-01-22"
+      },
+      "additionalneeds": "Late checkout"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"bookingid\":1757,\"booking\":{\"firstname\":\"Peter\",\"lastname\":\"Aggarwal\",\"totalprice\":6579,\"depositpaid\":false,\"bookingdates\":{\"checkin\":\"2027-01-16\",\"checkout\":\"2027-01-22\"},\"additionalneeds\":\"Late checkout\"}}"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "PUT",
+    "url": "https://restful-booker.herokuapp.com/booking/1754",
+    "body": {
+      "firstname": "Zehaan",
+      "lastname": "Choudhury",
+      "totalprice": 7499,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-02-24",
+        "checkout": "2027-03-01"
+      },
+      "additionalneeds": "Breakfast"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"firstname\":\"Zehaan\",\"lastname\":\"Choudhury\",\"totalprice\":7499,\"depositpaid\":false,\"bookingdates\":{\"checkin\":\"2027-02-24\",\"checkout\":\"2027-03-01\"},\"additionalneeds\":\"Breakfast\"}"
+  }
+}

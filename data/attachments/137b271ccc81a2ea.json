@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "PUT",
+    "url": "https://restful-booker.herokuapp.com/booking/1741",
+    "body": {
+      "firstname": "Kavya",
+      "lastname": "Nori",
+      "totalprice": 3015,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2027-02-16",
+        "checkout": "2027-02-20"
+      },
+      "additionalneeds": "Airport pickup"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"firstname\":\"Kavya\",\"lastname\":\"Nori\",\"totalprice\":3015,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2027-02-16\",\"checkout\":\"2027-02-20\"},\"additionalneeds\":\"Airport pickup\"}"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "PUT",
+    "url": "https://restful-booker.herokuapp.com/booking/1749",
+    "body": {
+      "firstname": "Damini",
+      "lastname": "Saini",
+      "totalprice": 3696,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2027-02-14",
+        "checkout": "2027-02-20"
+      },
+      "additionalneeds": "Late checkout"
+    }
+  },
+  "response": {
+    "status": 403,
+    "body": "Forbidden"
+  }
+}

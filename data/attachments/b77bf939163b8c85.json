@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "PUT",
+    "url": "https://restful-booker.herokuapp.com/booking/1743",
+    "body": {
+      "firstname": "Reva",
+      "lastname": "Varty",
+      "totalprice": 3507,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-02-14",
+        "checkout": "2027-02-17"
+      },
+      "additionalneeds": "Breakfast"
+    }
+  },
+  "response": {
+    "status": 403,
+    "body": "Forbidden"
+  }
+}

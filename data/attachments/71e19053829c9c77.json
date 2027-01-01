@@ -1,0 +1,11 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://restful-booker.herokuapp.com/booking/0",
+    "body": null
+  },
+  "response": {
+    "status": 404,
+    "body": "Not Found"
+  }
+}

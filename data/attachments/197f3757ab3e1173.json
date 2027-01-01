@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "PATCH",
+    "url": "https://restful-booker.herokuapp.com/booking/1740",
+    "body": {
+      "totalprice": 7777
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"firstname\":\"Chaitanya\",\"lastname\":\"Bhalla\",\"totalprice\":7777,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2027-01-30\",\"checkout\":\"2027-01-31\"},\"additionalneeds\":\"Breakfast\"}"
+  }
+}

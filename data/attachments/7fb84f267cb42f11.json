@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://restful-booker.herokuapp.com/booking",
+    "body": {
+      "firstname": "Mitali",
+      "lastname": "Agate",
+      "totalprice": 7423,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2027-02-19",
+        "checkout": "2027-02-25"
+      },
+      "additionalneeds": "Breakfast"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"bookingid\":1749,\"booking\":{\"firstname\":\"Mitali\",\"lastname\":\"Agate\",\"totalprice\":7423,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2027-02-19\",\"checkout\":\"2027-02-25\"},\"additionalneeds\":\"Breakfast\"}}"
+  }
+}
